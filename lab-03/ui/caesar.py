@@ -10,7 +10,6 @@
 import os
 from PyQt5 import QtCore, QtGui, QtWidgets
 
-# Trỏ đường dẫn tới thư mục platforms nằm ngay trong lab-03
 os.environ['QT_QPA_PLATFORM_PLUGIN_PATH'] = "./platforms"
 
 class Ui_MainWindow(object):
